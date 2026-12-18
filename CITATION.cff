@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the software version and the associated study when using these research materials."
+type: software
+title: "Delayed effects of telemetry discontinuities on hard drive failure forecasts and maintenance priorities"
+version: "1.0.0"
+authors:
+  - given-names: "Taner"
+    family-names: "Yılmaz"
+    affiliation: "Fırat University"
+keywords:
+  - survival analysis
+  - reliability
+  - telemetry
+  - predictive maintenance
